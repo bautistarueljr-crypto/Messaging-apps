@@ -1,0 +1,9 @@
+.env
+.dart_tool/
+.packages
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite
+*.sqlite3
+data/
