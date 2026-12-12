@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09090d">
+  <title>A Little Something for You</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; color: #f5f0ed;
+      background: radial-gradient(ellipse at 50% 0%, #28202b 0%, #111016 42%, #08080c 100%);
+      font-family: 'DM Sans', sans-serif; display: grid; place-items: center;
+      padding: 28px 16px; overflow-x: hidden;
+    }
+    .glow { position: fixed; width: 260px; height: 260px; border-radius: 50%;
+      background: #a56b8b; filter: blur(120px); opacity: .12; pointer-events: none; }
+    .glow.one { top: 8%; left: -100px; }
+    .glow.two { bottom: 0; right: -100px; background: #6e78a8; }
+    main { width: min(100%, 760px); position: relative; }
+    .topline { text-align: center; color: #c8a9ba; letter-spacing: .25em;
+      text-transform: uppercase; font-size: .68rem; margin-bottom: 18px; }
+    .card { background: rgba(20, 18, 25, .82); border: 1px solid rgba(231, 202, 220, .16);
+      border-radius: 24px; padding: clamp(26px, 6vw, 54px);
+      box-shadow: 0 24px 90px rgba(0,0,0,.42); backdrop-filter: blur(12px); }
+    .heart { text-align: center; color: #d69ab8; font-size: 1.35rem; margin-bottom: 16px; }
+    h1 { font-family: 'Playfair Display', serif; font-weight: 500; text-align: center;
+      font-size: clamp(2rem, 7vw, 3.35rem); line-height: 1.15; margin: 0; }
+    .subtitle { color: #b9aeb8; text-align: center; margin: 14px 0 30px; font-size: .94rem; }
+    .divider { width: 54px; height: 1px; background: #b77f9c; margin: 0 auto 30px; opacity: .8; }
+    .letter { font-size: clamp(.98rem, 2.5vw, 1.08rem); line-height: 1.95; color: #e4dce2; }
+    .paragraph { display: none; opacity: 0; transform: translateY(8px); }
+    .paragraph.show { display: block; animation: reveal .65s ease forwards; }
+    .paragraph + .paragraph { margin-top: 22px; }
+    @keyframes reveal { to { opacity: 1; transform: translateY(0); } }
+    .highlight { color: #e7b4ce; font-family: 'Playfair Display', serif; font-style: italic; }
+    .controls { display: flex; justify-content: center; gap: 12px; margin-top: 32px; flex-wrap: wrap; }
+    button { border: 1px solid #b77f9c; color: #fff; background: #8e5876;
+      padding: 13px 24px; border-radius: 999px; font: 600 .9rem 'DM Sans', sans-serif;
+      cursor: pointer; transition: .2s ease; }
+    button:hover { background: #a66b8b; transform: translateY(-2px); }
+    button.secondary { background: transparent; color: #d9c6d2; border-color: rgba(231,202,220,.3); }
+    button:focus-visible { outline: 2px solid #f0c4dc; outline-offset: 4px; }
+    .progress { text-align: center; color: #968894; font-size: .76rem; margin-top: 18px; }
+    .signature { text-align: center; color: #d5a8bf; font-family: 'Playfair Display', serif;
+      font-style: italic; font-size: 1.25rem; margin-top: 28px; display: none; }
+    .signature.show { display: block; animation: reveal .8s ease forwards; }
+    footer { text-align: center; color: #817783; font-size: .72rem; margin-top: 22px; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+  </style>
+</head>
+<body>
+  <div class="glow one"></div><div class="glow two"></div>
+  <main>
+    <div class="topline">A little note from the heart</div>
+    <section class="card" aria-label="Personal letter">
+      <div class="heart">♡</div>
+      <h1>To Someone<br><span class="highlight">Special</span></h1>
+      <p class="subtitle">Some people make ordinary days unforgettable.</p>
+      <div class="divider"></div>
+
+      <div class="letter" aria-live="polite">
+        <p class="paragraph show">Since the day I met you guys, I’ve felt comfortable being around you. Kanang feeling bitaw nga you don’t have to pretend to be someone else just to fit in. Walay plastikay, walay pinugos nga pakikisama, just genuine people with the same humor and energy. I never expected that I would find a group of people whom I could laugh with and be myself around.</p>
+
+        <p class="paragraph">As time passed, I started getting to know each of you better. Every joke, every random conversation, and every moment we shared became something worth remembering. It’s amazing how people you barely know at first can eventually become people you look forward to seeing every day.</p>
+
+        <p class="paragraph">And then came the day nga naila tika. At first, wala ra gyud koy gi-expect, but everything somehow changed when I heard your voice. Ambot unsay naa ato, pero pagdungog nako sa imong tingog, mao to, <span class="highlight">na-fall ang choy.</span> HAHAHA. Something about the way you speak caught my attention, and without even realizing it, you became someone I wanted to know more.</p>
+
+        <p class="paragraph">I never thought that a simple introduction, a random conversation, or even just hearing someone's voice could make me feel this way. Maybe it was the comfort, the laughter, or the little things that made everything special. What started as an ordinary day slowly became a memory that I would always look back on with a smile.</p>
+
+        <p class="paragraph">I’m genuinely thankful nga nag-abot ta sa akong kinabuhi. Not only because I got to meet amazing people, but also because I got the chance to know someone like you. I don't know what the future holds, but one thing is certain: I'm glad that our paths crossed. And if there's one thing I can say, it's that <span class="highlight">among all the voices I've heard, yours was the one that made the choy fall.</span></p>
+      </div>
+
+      <div class="signature" id="signature">— from the choy ♡</div>
+      <div class="controls">
+        <button id="nextBtn" type="button">Read next paragraph →</button>
+        <button id="restartBtn" class="secondary" type="button" hidden>Read again</button>
+      </div>
+      <div class="progress" id="progress">Paragraph 1 of 5</div>
+    </section>
+    <footer>Made with a little courage and a lot of sincerity.</footer>
+  </main>
+  <script>
+    const paragraphs = [...document.querySelectorAll('.paragraph')];
+    const nextBtn = document.getElementById('nextBtn');
+    const restartBtn = document.getElementById('restartBtn');
+    const progress = document.getElementById('progress');
+    const signature = document.getElementById('signature');
+    let current = 0;
+
+    nextBtn.addEventListener('click', () => {
+      if (current < paragraphs.length - 1) {
+        paragraphs[current].classList.remove('show');
+        current++;
+        paragraphs[current].classList.add('show');
+        progress.textContent = `Paragraph ${current + 1} of ${paragraphs.length}`;
+      }
+      if (current === paragraphs.length - 1) {
+        nextBtn.hidden = true;
+        signature.classList.add('show');
+        restartBtn.hidden = false;
+        progress.textContent = 'The end ♡';
+      }
+    });
+
+    restartBtn.addEventListener('click', () => {
+      paragraphs.forEach((p, i) => p.classList.toggle('show', i === 0));
+      current = 0;
+      signature.classList.remove('show');
+      restartBtn.hidden = true;
+      nextBtn.hidden = false;
+      progress.textContent = 'Paragraph 1 of 5';
+    });
+  </script>
+</body>
+</html>
